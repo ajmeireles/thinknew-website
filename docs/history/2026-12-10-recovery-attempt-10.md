@@ -1,0 +1,17 @@
+# Recovery attempt 10 — consolidation and publication review
+
+Date: 2026-12-10. Owner's assessment of original-animation local preview: "Diria que esta bom". Recorded as preliminary visual acceptance, not approval of publication, security, licensing or exact pixel fidelity.
+
+Reopened V2 and V3 archives; ZIP CRC passed, 122+32 manifest entries rehashed successfully. Reverified 39 Arquivo.pt HTML against both SHA-256 and declared base32 SHA-1, and 25 Wayback HTML against named digest; 64 entries, 43 distinct SHA-256 values. Four Wayback graphic payloads also match named digest. Six external font payloads match prior local manifest; four first-party font resources match V2 manifest. Font bytes remain with owner in previously supplied archives; V4 records ten paths and SHA-256 values and does not redistribute fonts.
+
+Private consolidated V4 delivered (160 entries, including new manifest). Keeps source evidence and original bytes in separate directories, except font bytes which are referenced. New standalone V4 combines launch countdown reconstruction with the two approved Slit Slider frames, preserving the decoded institutional frame contents unchanged. Offline local font integration tool reads and verifies the six fonts from owner's existing Wayback ZIP; no font binaries distributed. Chromium tests on both basic and locally font-integrated previews passed: selection of three versions, 4 countdown units, 6/9 institutional slides, forward/reverse navigation and no page errors or external HTTP(S) requests. Raleway font loading confirmed in each frame; Lato loads in institutional editions. Actual Safari test pending. Countdown plugin not recovered; reconstruction is approximate. No complete archival coverage or security assurance claimed.
+
+## Preliminary security and rights review
+
+- jQuery legacy versions: CVE-2020-11023 (https://github.com/advisories/GHSA-jpcq-cgw6-v4j6). Bootstrap 3.3.5/3.3.7: CVE-2019-8331 (https://github.com/advisories/GHSA-9v3m-8fp8-mj99). Preserve legacy code inertly; isolated original-animation preview for local archival inspection only.
+- Recovered dependency headers mention licensing for jQuery, Bootstrap and KineticJS. Six external font metadata records refer to OFL; exact historical source digests and complete redistribution terms not independently established. Font Awesome kit and Animals Normal redistribution rights unresolved.
+- Owner's copyright authorization for archival logos, images and texts must be documented before public redistribution. Historical product and certification statements must not imply current validity. No raw proxy-injected files, tracking or private data published.
+- GitHub Pages supports public repositories on GitHub Free: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site . Proposal: separate publishing branch/workflow with reviewed, sanitized public edition, no vulnerable legacy executable dependencies, explicit archival notice, tests and owner approval; no change to domain DNS.
+- Publication gate: BLOCKED pending rights confirmation, safe public build, security review, approval to merge and Pages configuration. Existing draft PR #1 retained; main unchanged.
+
+No historical asset payloads or executable previews committed publicly. P00 governance not yet complete. P01 historical preservation substantially achieved, publication incomplete.
