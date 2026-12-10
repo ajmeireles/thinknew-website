@@ -11,3 +11,6 @@
 Sem manutenção recorrente obrigatória; não é necessário alojamento. O GitHub público não é backup completo. Direitos de redistribuição de terceiros e conteúdos institucionais não confirmados de modo suficiente para republicação. Não copiar payloads históricos ou dados brutos para a branch pública. Uma futura migração ou publicação exige decisão expressa e revisão de segurança/direitos.
 
 Estado: aguarda confirmação da cópia local e aprovação explícita para merge/release. P00 de um eventual website novo permanece fora do âmbito de encerramento.
+
+## Adenda de continuidade
+O proprietário informou ter eliminado as cópias no Mac. A instrução anterior de localização local fica condicionada à recuperação dos arquivos de origem. O objetivo passa a ser preservação remota privada, com hashes registados em CLOSURE.md. Não assumir que os arquivos estão no GitHub antes de verificar a transferência. A cópia RC1 permite visualização offline sem os dez recursos tipográficos; a recuperação integral da tipografia exige os arquivos de origem. Sem publicação nem novo desenvolvimento.
