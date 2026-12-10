@@ -22,3 +22,16 @@ Teste efetivo de extração do RC1, script de verificação, montagem local com 
 
 ## Gate final
 Confirmar posse dos backups privados, aceitar limitações e âmbito de documentação pública, aprovar merge e criação de versão estável. Não criar GitHub Pages nem modificar domínio. Encerramento formal apenas depois destas verificações.
+
+## Adenda — preservação independente do computador local (2026-12-10)
+O proprietário informou ter eliminado os ficheiros do Mac. Os arquivos continuam acessíveis nesta sessão; não se presume uma cópia local nem uma cópia remota privada. Revalidação efetiva: CRC RC1, 177/177 hashes e 10/10 referências tipográficas nos dois arquivos de origem, todos correspondentes. RC1 permanece byte a byte inalterado.
+
+Destino proposto: repositório privado separado `ajmeireles/thinknew-historical-archive`, exclusivamente para preservação, sem Pages ou deploy. O conector disponível não disponibiliza criação de repositórios, transferência direta do ZIP local ou criação de releases. A criação do repositório e transferência binária não foram efetuadas. A documentação pública não substitui a cópia privada. Não colocar conteúdo histórico no repositório público.
+
+| Arquivo | Bytes | SHA-256 |
+|---|---:|---|
+| thinknew-arquivo-historico-v1.0.0-rc1.zip | 8440467 | e003ff0c3ae85b25060ab77c6805815feb20a4efa6080fa44b1993ecd6279f73 |
+| thinknew-arquivo-historico-consolidado-v2.zip (origem das quatro fontes locais) | 4705030 | 10025967350bfbef684d778b1a10ecabc44892ca352267c127b877a0868893e2 |
+| thinknew-wayback-results.zip (origem das seis fontes externas) | 449473 | 4b15ff66ad49b2298321648bab93541b24d39c586c96635af3eac4c2b8c1aa7b |
+
+Git blob SHA-1 esperado do RC1: `8c94b5be0e22e218196183799626a394e9fe6501`. Não representa um blob já carregado. A cópia RC1 é navegável offline, mas não inclui integralmente os ficheiros tipográficos; as referências e hashes permanecem documentados. A preservação independente das fontes exige guardar os originais detidos pelo proprietário de forma privada e autorizada. Encerramento formal permanece bloqueado até verificação do arquivo remoto, aceitação de limitações e finalização da versão estável; não houve merge.
