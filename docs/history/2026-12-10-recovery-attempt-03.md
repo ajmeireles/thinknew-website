@@ -1,0 +1,9 @@
+# Recovery attempt 03 — 2026-12-10
+
+Source: owner-supplied V3 ZIP; manifest timestamp 2026-12-10T14:22:45.269438+00:00. ZIP CRC, all ten index-page SHA-256 values and all 39 downloaded HTML SHA-256 values match manifest. 65 records: 39 HTTP 200, 24 HTTP 301, 2 HTTP 403. Two nonempty index pages (50+15 records); subsequent pages empty; pagination cap reached, so completeness outside the supplied index is not established.
+
+All 39 received HTML files had a four-script network security injection in the head. Removing only that contiguous block from the bytes (without reserialization or other edits) produced SHA-1 base32 digests matching the declared Arquivo.pt digest for all 39 files. This is strong byte-level agreement with archive metadata, not a claim about original server-side code or complete visual recovery. Raw injected data and security identifiers are not published. The owner should preserve the original ZIP privately.
+
+18 distinct validated HTML digests; three visible-text groups: February 2017 launch countdown (1 capture), August 2017–March 2021 institutional services (25 captures), October 2021–October 2023 institutional services and products (13 captures). Historical product names: think Invoice, think PME, think Store. No current commercial or certification claims established.
+
+Prepared a private ZIP containing the 39 corrected HTML files, SHA-256/digest manifest, 81 first-party resource requests for three representative captures (20170222145405, 20170807085645, 20231019102417), and bounded asset downloader. Syntax, basic MIME/signature rejection and ZIP CRC tests passed; remote execution pending. Assets not recovered yet. External libraries and visual reconstruction remain pending. Do not execute legacy scripts or publish archival copies before reviewing rights, sensitive content and security. No raw or corrected website HTML committed at this stage; no merge.
