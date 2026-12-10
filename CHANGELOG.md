@@ -11,3 +11,8 @@
 ## Inicialização — 2026-12-10
 - Repositório público e branch main inicial.
 - Pesquisa histórica e recuperação em branch independente, PR #1 em Draft.
+
+## Adenda RC1 — 2026-12-10
+- Repositório privado criado pelo proprietário e ZIP carregado manualmente.
+- SHA-256 recalculado sobre os bytes obtidos do GitHub: correspondência integral; recuperação remota do RC1 assegurada enquanto o repositório permanecer acessível.
+- Tipografia integral e segunda cópia independente não confirmadas. Merge e versão estável pendentes.
