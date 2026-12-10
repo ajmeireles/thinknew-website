@@ -14,3 +14,6 @@ Estado: aguarda confirmação da cópia local e aprovação explícita para merg
 
 ## Adenda de continuidade
 O proprietário informou ter eliminado as cópias no Mac. A instrução anterior de localização local fica condicionada à recuperação dos arquivos de origem. O objetivo passa a ser preservação remota privada, com hashes registados em CLOSURE.md. Não assumir que os arquivos estão no GitHub antes de verificar a transferência. A cópia RC1 permite visualização offline sem os dez recursos tipográficos; a recuperação integral da tipografia exige os arquivos de origem. Sem publicação nem novo desenvolvimento.
+
+## Adenda final de localização (2026-12-10)
+A cópia remota privada do RC1 já existe e foi verificada byte a byte por SHA-256. Recuperar em `ajmeireles/thinknew-historical-archive`, branch main, ficheiro `thinknew-arquivo-historico-v1.0.0-rc1.zip`. Verificar o manifesto e abrir a visualização offline. As instruções anteriores sobre a montagem tipográfica dependem dos ZIP de origem, cuja preservação remota não está confirmada. Não presumir segunda cópia de segurança. Mantém-se a proibição de publicar o site.
